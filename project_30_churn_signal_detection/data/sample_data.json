@@ -1,0 +1,692 @@
+[
+  {
+    "event_id": "evt-4d5fafc683",
+    "customer_id": "CUST-75481",
+    "event_type": "purchase",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 5,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:11:08"
+  },
+  {
+    "event_id": "evt-bb99038df7",
+    "customer_id": "CUST-72589",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 784,
+    "days_since_last_purchase": 2,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:11:08"
+  },
+  {
+    "event_id": "evt-8eb2ad05de",
+    "customer_id": "CUST-30597",
+    "event_type": "support_ticket",
+    "channel": "phone",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 53,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:26:21"
+  },
+  {
+    "event_id": "evt-0a4c2af863",
+    "customer_id": "CUST-57210",
+    "event_type": "purchase",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 7,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:12:17"
+  },
+  {
+    "event_id": "evt-53411772a8",
+    "customer_id": "CUST-73804",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 526,
+    "days_since_last_purchase": 12,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:16:31"
+  },
+  {
+    "event_id": "evt-ab2ccdd638",
+    "customer_id": "CUST-48887",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:24:52"
+  },
+  {
+    "event_id": "evt-ae4b1fc60b",
+    "customer_id": "CUST-75481",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 778,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:00:29"
+  },
+  {
+    "event_id": "evt-9024d3540b",
+    "customer_id": "CUST-42971",
+    "event_type": "purchase",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:26:07"
+  },
+  {
+    "event_id": "evt-783f852b51",
+    "customer_id": "CUST-30597",
+    "event_type": "support_ticket",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 34,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:13:28"
+  },
+  {
+    "event_id": "evt-35e035e3ee",
+    "customer_id": "CUST-30597",
+    "event_type": "login",
+    "channel": "web",
+    "session_duration_sec": 31,
+    "days_since_last_purchase": 51,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:00:58"
+  },
+  {
+    "event_id": "evt-8a78b2d7f6",
+    "customer_id": "CUST-57210",
+    "event_type": "app_open",
+    "channel": "email",
+    "session_duration_sec": 783,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:02:44"
+  },
+  {
+    "event_id": "evt-679b304448",
+    "customer_id": "CUST-30597",
+    "event_type": "support_ticket",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 45,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:09:09"
+  },
+  {
+    "event_id": "evt-9ed9898074",
+    "customer_id": "CUST-98789",
+    "event_type": "login",
+    "channel": "phone",
+    "session_duration_sec": 270,
+    "days_since_last_purchase": 7,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:20:27"
+  },
+  {
+    "event_id": "evt-a80005887a",
+    "customer_id": "CUST-94421",
+    "event_type": "unsubscribe_email",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 60,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:17:06"
+  },
+  {
+    "event_id": "evt-7b8a46df16",
+    "customer_id": "CUST-75481",
+    "event_type": "login",
+    "channel": "email",
+    "session_duration_sec": 824,
+    "days_since_last_purchase": 5,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:14:15"
+  },
+  {
+    "event_id": "evt-55824e163b",
+    "customer_id": "CUST-75481",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 409,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:25:18"
+  },
+  {
+    "event_id": "evt-48d3ceb22a",
+    "customer_id": "CUST-91856",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 741,
+    "days_since_last_purchase": 2,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:29:43"
+  },
+  {
+    "event_id": "evt-a391464b65",
+    "customer_id": "CUST-33100",
+    "event_type": "cancel_start",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 48,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:10:56"
+  },
+  {
+    "event_id": "evt-241af21e01",
+    "customer_id": "CUST-48887",
+    "event_type": "app_open",
+    "channel": "email",
+    "session_duration_sec": 1145,
+    "days_since_last_purchase": 12,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:12:07"
+  },
+  {
+    "event_id": "evt-857c105185",
+    "customer_id": "CUST-57210",
+    "event_type": "app_open",
+    "channel": "web",
+    "session_duration_sec": 766,
+    "days_since_last_purchase": 8,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:04:07"
+  },
+  {
+    "event_id": "evt-e5d7a474ec",
+    "customer_id": "CUST-30597",
+    "event_type": "purchase",
+    "channel": "phone",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 30,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:26:31"
+  },
+  {
+    "event_id": "evt-f9e0680f98",
+    "customer_id": "CUST-73804",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 136,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:24:26"
+  },
+  {
+    "event_id": "evt-680740421e",
+    "customer_id": "CUST-57210",
+    "event_type": "login",
+    "channel": "email",
+    "session_duration_sec": 226,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:10:10"
+  },
+  {
+    "event_id": "evt-513ef1ba72",
+    "customer_id": "CUST-57210",
+    "event_type": "app_open",
+    "channel": "email",
+    "session_duration_sec": 417,
+    "days_since_last_purchase": 10,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:16:02"
+  },
+  {
+    "event_id": "evt-525a7ba1d8",
+    "customer_id": "CUST-48887",
+    "event_type": "purchase",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:22:09"
+  },
+  {
+    "event_id": "evt-4f82f9ed9b",
+    "customer_id": "CUST-42971",
+    "event_type": "support_ticket",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:03:46"
+  },
+  {
+    "event_id": "evt-0d40c8938b",
+    "customer_id": "CUST-94979",
+    "event_type": "purchase",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:28:02"
+  },
+  {
+    "event_id": "evt-a871dcd0e6",
+    "customer_id": "CUST-48887",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 793,
+    "days_since_last_purchase": 12,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:13:22"
+  },
+  {
+    "event_id": "evt-9080c4b1bf",
+    "customer_id": "CUST-48887",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 492,
+    "days_since_last_purchase": 12,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:23:18"
+  },
+  {
+    "event_id": "evt-af12a8da21",
+    "customer_id": "CUST-48887",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 1126,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:09:38"
+  },
+  {
+    "event_id": "evt-32d98436c1",
+    "customer_id": "CUST-30597",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 38,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:09:44"
+  },
+  {
+    "event_id": "evt-c1d18bdff0",
+    "customer_id": "CUST-94421",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 22,
+    "days_since_last_purchase": 59,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:16:42"
+  },
+  {
+    "event_id": "evt-068ad55149",
+    "customer_id": "CUST-48887",
+    "event_type": "purchase",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 3,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:08:46"
+  },
+  {
+    "event_id": "evt-eeaf813d6b",
+    "customer_id": "CUST-30597",
+    "event_type": "review",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 42,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:08:29"
+  },
+  {
+    "event_id": "evt-8ed300a817",
+    "customer_id": "CUST-48887",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 605,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:23:40"
+  },
+  {
+    "event_id": "evt-c5d1e1f71d",
+    "customer_id": "CUST-98789",
+    "event_type": "login",
+    "channel": "web",
+    "session_duration_sec": 1055,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:01:53"
+  },
+  {
+    "event_id": "evt-4fbd5e7b14",
+    "customer_id": "CUST-91856",
+    "event_type": "review",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 10,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:20:06"
+  },
+  {
+    "event_id": "evt-3ddcdd84e0",
+    "customer_id": "CUST-42971",
+    "event_type": "purchase",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 0,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:27:02"
+  },
+  {
+    "event_id": "evt-2349d51a5e",
+    "customer_id": "CUST-48887",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 1026,
+    "days_since_last_purchase": 7,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T07:56:26"
+  },
+  {
+    "event_id": "evt-e080439eda",
+    "customer_id": "CUST-75481",
+    "event_type": "support_ticket",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 6,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:24:41"
+  },
+  {
+    "event_id": "evt-00bead2ca7",
+    "customer_id": "CUST-72589",
+    "event_type": "app_open",
+    "channel": "web",
+    "session_duration_sec": 1159,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T07:57:03"
+  },
+  {
+    "event_id": "evt-bcc8eccd87",
+    "customer_id": "CUST-33100",
+    "event_type": "cancel_start",
+    "channel": "phone",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 60,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:18:33"
+  },
+  {
+    "event_id": "evt-bd996b7553",
+    "customer_id": "CUST-48887",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 3,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:05:28"
+  },
+  {
+    "event_id": "evt-c18f4e7e3f",
+    "customer_id": "CUST-94421",
+    "event_type": "unsubscribe_email",
+    "channel": "phone",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 33,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:25:57"
+  },
+  {
+    "event_id": "evt-78f9e76d1e",
+    "customer_id": "CUST-75481",
+    "event_type": "unsubscribe_email",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 8,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:29:52"
+  },
+  {
+    "event_id": "evt-00ba446449",
+    "customer_id": "CUST-72589",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 997,
+    "days_since_last_purchase": 10,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:07:45"
+  },
+  {
+    "event_id": "evt-3799db3887",
+    "customer_id": "CUST-73804",
+    "event_type": "review",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:14:05"
+  },
+  {
+    "event_id": "evt-c1c88c465c",
+    "customer_id": "CUST-30597",
+    "event_type": "cancel_start",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 59,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:28:29"
+  },
+  {
+    "event_id": "evt-7a690a4fcc",
+    "customer_id": "CUST-94421",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 33,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:09:35"
+  },
+  {
+    "event_id": "evt-7118bad143",
+    "customer_id": "CUST-33100",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 46,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:20:26"
+  },
+  {
+    "event_id": "evt-862b5b3241",
+    "customer_id": "CUST-73804",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 660,
+    "days_since_last_purchase": 3,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:29:53"
+  },
+  {
+    "event_id": "evt-0f6cf33173",
+    "customer_id": "CUST-57210",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 1031,
+    "days_since_last_purchase": 2,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:16:25"
+  },
+  {
+    "event_id": "evt-e7598561f3",
+    "customer_id": "CUST-91856",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 112,
+    "days_since_last_purchase": 0,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:19:51"
+  },
+  {
+    "event_id": "evt-e839165f32",
+    "customer_id": "CUST-98789",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 1019,
+    "days_since_last_purchase": 5,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:12:02"
+  },
+  {
+    "event_id": "evt-66f0764510",
+    "customer_id": "CUST-94979",
+    "event_type": "app_open",
+    "channel": "phone",
+    "session_duration_sec": 753,
+    "days_since_last_purchase": 9,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:09:07"
+  },
+  {
+    "event_id": "evt-8a75f8e04a",
+    "customer_id": "CUST-91856",
+    "event_type": "support_ticket",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:04:43"
+  },
+  {
+    "event_id": "evt-596d2157f4",
+    "customer_id": "CUST-33100",
+    "event_type": "unsubscribe_email",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 27,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:11:06"
+  },
+  {
+    "event_id": "evt-ad9dfc4596",
+    "customer_id": "CUST-48887",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 901,
+    "days_since_last_purchase": 0,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:17:25"
+  },
+  {
+    "event_id": "evt-8eea49a480",
+    "customer_id": "CUST-48887",
+    "event_type": "review",
+    "channel": "email",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 7,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:13:47"
+  },
+  {
+    "event_id": "evt-2cc9024752",
+    "customer_id": "CUST-98789",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 935,
+    "days_since_last_purchase": 10,
+    "loyalty_tier": "silver",
+    "event_time": "2025-03-15T08:17:21"
+  },
+  {
+    "event_id": "evt-0fee5dfce4",
+    "customer_id": "CUST-30597",
+    "event_type": "support_ticket",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 59,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:27:21"
+  },
+  {
+    "event_id": "evt-f72fab8eb5",
+    "customer_id": "CUST-75481",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 1072,
+    "days_since_last_purchase": 4,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:23:03"
+  },
+  {
+    "event_id": "evt-32c93ef9df",
+    "customer_id": "CUST-30597",
+    "event_type": "cancel_start",
+    "channel": "phone",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 25,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:12:59"
+  },
+  {
+    "event_id": "evt-31d244fab2",
+    "customer_id": "CUST-48887",
+    "event_type": "review",
+    "channel": "mobile",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 0,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:24:48"
+  },
+  {
+    "event_id": "evt-eb2c2f6f4f",
+    "customer_id": "CUST-72589",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 635,
+    "days_since_last_purchase": 13,
+    "loyalty_tier": "platinum",
+    "event_time": "2025-03-15T08:01:37"
+  },
+  {
+    "event_id": "evt-9024d3540b",
+    "customer_id": "CUST-42971",
+    "event_type": "purchase",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 14,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:26:07"
+  },
+  {
+    "event_id": "evt-4d5fafc683",
+    "customer_id": "CUST-75481",
+    "event_type": "purchase",
+    "channel": "web",
+    "session_duration_sec": 0,
+    "days_since_last_purchase": 5,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:11:08"
+  },
+  {
+    "event_id": "evt-0f6cf33173",
+    "customer_id": "CUST-57210",
+    "event_type": "login",
+    "channel": "mobile",
+    "session_duration_sec": 1031,
+    "days_since_last_purchase": 2,
+    "loyalty_tier": "bronze",
+    "event_time": "2025-03-15T08:16:25"
+  },
+  {
+    "event_id": "evt-55824e163b",
+    "customer_id": "CUST-75481",
+    "event_type": "app_open",
+    "channel": "mobile",
+    "session_duration_sec": 409,
+    "days_since_last_purchase": 15,
+    "loyalty_tier": "gold",
+    "event_time": "2025-03-15T08:25:18"
+  }
+]
